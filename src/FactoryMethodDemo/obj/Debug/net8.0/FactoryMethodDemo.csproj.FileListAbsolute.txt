@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\bin\Debug\net8.0\FactoryMethodDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\bin\Debug\net8.0\FactoryMethodDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\bin\Debug\net8.0\FactoryMethodDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\bin\Debug\net8.0\FactoryMethodDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\bin\Debug\net8.0\FactoryMethodDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\refint\FactoryMethodDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\FactoryMethodDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\FactoryMethodDemo\obj\Debug\net8.0\ref\FactoryMethodDemo.dll

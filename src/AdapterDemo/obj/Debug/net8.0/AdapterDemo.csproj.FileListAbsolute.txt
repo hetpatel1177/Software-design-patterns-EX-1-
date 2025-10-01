@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\bin\Debug\net8.0\AdapterDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\bin\Debug\net8.0\AdapterDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\bin\Debug\net8.0\AdapterDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\bin\Debug\net8.0\AdapterDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\bin\Debug\net8.0\AdapterDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\refint\AdapterDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\AdapterDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\AdapterDemo\obj\Debug\net8.0\ref\AdapterDemo.dll

@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\bin\Debug\net8.0\ObserverDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\bin\Debug\net8.0\ObserverDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\bin\Debug\net8.0\ObserverDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\bin\Debug\net8.0\ObserverDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\bin\Debug\net8.0\ObserverDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\refint\ObserverDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ObserverDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\ObserverDemo\obj\Debug\net8.0\ref\ObserverDemo.dll

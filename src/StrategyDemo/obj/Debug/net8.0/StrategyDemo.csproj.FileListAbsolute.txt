@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\bin\Debug\net8.0\StrategyDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\bin\Debug\net8.0\StrategyDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\bin\Debug\net8.0\StrategyDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\bin\Debug\net8.0\StrategyDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\bin\Debug\net8.0\StrategyDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\refint\StrategyDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\StrategyDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\StrategyDemo\obj\Debug\net8.0\ref\StrategyDemo.dll

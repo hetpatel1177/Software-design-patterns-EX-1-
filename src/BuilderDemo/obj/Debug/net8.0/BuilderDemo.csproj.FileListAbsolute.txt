@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\bin\Debug\net8.0\BuilderDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\bin\Debug\net8.0\BuilderDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\bin\Debug\net8.0\BuilderDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\bin\Debug\net8.0\BuilderDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\bin\Debug\net8.0\BuilderDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\refint\BuilderDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\BuilderDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\BuilderDemo\obj\Debug\net8.0\ref\BuilderDemo.dll

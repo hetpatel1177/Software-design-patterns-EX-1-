@@ -1,0 +1,14 @@
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\bin\Debug\net8.0\DecoratorDemo.exe
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\bin\Debug\net8.0\DecoratorDemo.deps.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\bin\Debug\net8.0\DecoratorDemo.runtimeconfig.json
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\bin\Debug\net8.0\DecoratorDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\bin\Debug\net8.0\DecoratorDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.AssemblyInfoInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.AssemblyInfo.cs
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.csproj.CoreCompileInputs.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\refint\DecoratorDemo.dll
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.pdb
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\DecoratorDemo.genruntimeconfig.cache
+D:\computer study\Exercise-1\DesignPatternsDemos\src\DecoratorDemo\obj\Debug\net8.0\ref\DecoratorDemo.dll
