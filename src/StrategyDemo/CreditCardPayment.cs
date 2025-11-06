@@ -16,7 +16,6 @@ namespace StrategyDemo
 
         public void Pay(decimal amount)
         {
-            // here you would integrate with CC gateway; this is a demo
             Console.WriteLine($"Processing credit card payment of ${amount} using card {_cardNumber}...");
             Console.WriteLine("Credit card payment processed.");
         }
